@@ -1,8 +1,12 @@
-# Hi 👋, I'm Nandakishor K P
+<div align="center">
 
-### Electronics & Communication Engineer | Python Full Stack Developer | AI Enthusiast
+# 👋 Hi, I'm Nandakishor K P
 
-I'm passionate about building real-world software solutions using Python, Django, React, and Artificial Intelligence.
+### Electronics & Communication Engineer | Python Full Stack Developer | AI Engineer in Progress
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+Full+Stack+Developer;AI+Engineer;Django+%7C+React+Developer;Machine+Learning+Enthusiast" />
+
+</div>
 
 ---
 
@@ -10,80 +14,85 @@ I'm passionate about building real-world software solutions using Python, Django
 
 - 🎓 B.Tech in Electronics & Communication Engineering
 - 💻 Python Full Stack Developer
-- 🌱 Currently learning Artificial Intelligence & Machine Learning
-- 🤖 Interested in Generative AI, LLMs, and AI-powered Applications
-- 🚀 Goal: Become an AI Engineer and build innovative AI products,FULL STACK DEVELOPER
+- 🤖 Learning Artificial Intelligence & Machine Learning
+- 🌱 Exploring LLMs and Generative AI
+- 🚀 Goal: Become an AI Engineer and build innovative AI products
 
 ---
 
-## 🛠 Skills
+## 🛠 Tech Stack
 
-### Languages
-- Python
-- JavaScript
-- HTML
-- CSS
-
-### Frameworks
-- Django
-- Django REST Framework
-- React.js
-
-### Database
-- PostgreSQL
-- SQLite
-
-### Tools
-- Git
-- GitHub
-- Docker
-- Linux
-- VS Code
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,git,github,docker,linux,postgres,vscode" />
+</p>
 
 ---
 
-## 📂 Projects
+## 📂 Featured Projects
 
 ### 🏥 Hospital Management System
-- Patient Registration
 - Appointment Booking
+- Patient Management
 - Doctor Dashboard
 - Django + React
-
----
 
 ### 💻 Asset Management System
 - Asset Tracking
 - Inventory Management
-- Repair Tickets
 - JWT Authentication
 - Django REST API + React
 
----
-
-### 🎬 Movie Recommendation Website
-- Django Web Application
-- Search Movies
-- Recommendation Features
+### 🎬 Movie Recommendation System
+- Django
+- Recommendation Logic
+- Responsive UI
 
 ---
 
-## 📈 Currently Learning
+## 📊 GitHub Statistics
 
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nandakishor-773&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandakishor-773&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Nandakishor-773&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+- Artificial Intelligence
 - Machine Learning
 - Deep Learning
-- Large Language Models (LLMs)
 - LangChain
 - FastAPI
-- Cloud Deployment
+- Docker
 
 ---
 
-## 📫 Connect with Me
+## 📫 Connect With Me
 
-- GitHub: https://github.com/Nandakishor-773
-- LinkedIn: linkedin.com/in/nandakishorkp
+- 💼 LinkedIn: *(Add your LinkedIn URL)*
+- 📧 Email: *(Add your Email)*
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+</div>
+
+
