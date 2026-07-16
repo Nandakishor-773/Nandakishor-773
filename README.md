@@ -84,8 +84,8 @@
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: *(Add your LinkedIn URL)*
-- 📧 Email: *(Add your Email)*
+- 💼 LinkedIn: linkedin.com/in/nandakishorkp
+- 📧 Email: kpnandakishor20030126@gmail.com
 
 ---
 
